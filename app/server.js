@@ -5,7 +5,7 @@ const VERSION = process.env.APP_VERSION ?? "dev";
 
 // 커밋을 위한 아무말
 function message() {
-  return `cicd-lab ${VERSION} ${os.hostname()}`;
+  return `hello ${VERSION} ${os.hostname()}`;
 }
 
 if (require.main === module) {
